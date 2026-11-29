@@ -48,6 +48,17 @@
   </tr>
 </table>
 
+## Interactive demos · 在线体验
+
+| Project | Experience |
+| --- | --- |
+| [Guided Reading Companion](https://rizetngan.github.io/guided-reading-companion/) | Problem → reading → reflection → action plan |
+| [CommerceCopyFlow](https://rizetngan.github.io/commerce-copyflow/) | Product knowledge → creative direction → copy → review |
+| [Short Video Sales Workflow](https://rizetngan.github.io/short-video-sales-workflow/) | Sample semantic clips → recomposition → review manifest |
+| [QianChuan Material Analytics](https://rizetngan.github.io/qianchuan-material-analytics/) | Sample data → filters → weighted ROI → CSV |
+
+These browser-based prototypes use sample content; they do not require an account or live AI service.
+
 ## More tools
 
 [Android WiFi Control](https://github.com/rizetngan/android-wifi-control) · [Short Video Sales Workflow](https://github.com/rizetngan/short-video-sales-workflow) · [QianChuan Material Analytics](https://github.com/rizetngan/qianchuan-material-analytics)
