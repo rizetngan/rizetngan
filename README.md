@@ -54,7 +54,6 @@
     </td>
     <td width="50%" valign="top"></td>
   </tr>
-  </tr>
 </table>
 
 ## Interactive demos · 在线体验
