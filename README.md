@@ -61,7 +61,7 @@
 | Project | Experience |
 | --- | --- |
 | [Interactive English Vocabulary](https://rizetngan.github.io/interactive-english-vocabulary/?demo=workflow) | Guided word learning → interaction gallery → recall → review |
-| [Guided Reading Companion](https://rizetngan.github.io/guided-reading-companion/) | Problem → reading → reflection → action plan |
+| [Guided Reading Companion](https://rizetngan.github.io/guided-reading-companion/) | Personal books → guided choices → related passages → reading insights |
 | [CommerceCopyFlow](https://rizetngan.github.io/commerce-copyflow/) | Product knowledge → creative direction → copy → review |
 | [Short Video Sales Workflow](https://rizetngan.github.io/short-video-sales-workflow/) | Sample semantic clips → recomposition → review manifest |
 | [QianChuan Material Analytics](https://rizetngan.github.io/qianchuan-material-analytics/) | Sample data → filters → weighted ROI → CSV |
