@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img" aria-labelledby="title desc">
+  <title id="title">Rizet Ngan — Product Atelier</title>
+  <desc id="desc">A warm ivory architectural composition with a terracotta arched doorway and editorial typography.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6F3ED"/>
+      <stop offset="1" stop-color="#EAE5DC"/>
+    </linearGradient>
+    <linearGradient id="terracotta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B56B58"/>
+      <stop offset="1" stop-color="#8F4439"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#BDB5A9" stroke-width="0.7" opacity="0.24"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="360" fill="url(#paper)"/>
+  <rect width="1440" height="360" fill="url(#grid)"/>
+  <path d="M0 314H1440" stroke="#9C9488" stroke-width="1" opacity="0.45"/>
+  <path d="M82 44V316" stroke="#A04D3E" stroke-width="2" opacity="0.7"/>
+  <text x="112" y="76" fill="#6D6A63" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="4">INDEPENDENT PRODUCT BUILDER</text>
+  <text x="108" y="180" fill="#252725" font-family="Georgia, 'Times New Roman', serif" font-size="88" letter-spacing="-2">Rizet Ngan</text>
+  <path d="M112 211H590" stroke="#A04D3E" stroke-width="2"/>
+  <text x="112" y="255" fill="#50565A" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="2.3">AI SYSTEMS  ·  DESKTOP TOOLS  ·  WORKFLOW DESIGN</text>
+  <text x="112" y="296" fill="#77736C" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.1">THINK CLEARLY  /  BUILD USEFULLY  /  SHIP WITH CARE</text>
+  <g transform="translate(890 18)">
+    <path d="M72 296V153C72 67 139 10 225 10C311 10 378 67 378 153V296Z" fill="none" stroke="#5D6466" stroke-width="2" opacity="0.75"/>
+    <path d="M102 296V158C102 91 154 44 225 44C296 44 348 91 348 158V296Z" fill="url(#terracotta)"/>
+    <path d="M130 296V164C130 112 168 76 225 76C282 76 320 112 320 164V296Z" fill="#E8DED0"/>
+    <path d="M154 296V168C154 128 181 102 225 102C269 102 296 128 296 168V296Z" fill="#C5B6A4"/>
+    <path d="M181 296V174C181 146 197 128 225 128C253 128 269 146 269 174V296Z" fill="#343A3A"/>
+    <path d="M225 128V296" stroke="#D6C8B6" stroke-width="2" opacity="0.65"/>
+    <circle cx="315" cy="68" r="25" fill="#D8B68E" opacity="0.9"/>
+    <path d="M35 296H420" stroke="#5D6466" stroke-width="1.5" opacity="0.65"/>
+    <path d="M24 296V230H58V296" fill="#A7A49B" opacity="0.65"/>
+    <path d="M392 296V202H426V296" fill="#A7A49B" opacity="0.65"/>
+    <path d="M10 314H438" stroke="#A04D3E" stroke-width="2" opacity="0.65"/>
+  </g>
+  <text x="1320" y="334" fill="#77736C" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2" text-anchor="end">R.N / 2026</text>
+</svg>
